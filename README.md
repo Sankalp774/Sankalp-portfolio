@@ -1,7 +1,5 @@
 # Sankalp-portfolio (legacy duplicate)
 
-![Sankalp-portfolio project poster](docs/artwork/project-poster.png)
-
 > **Created:** (2026-06-17)  
 > **Latest update:** (2026-07-22) — Legacy duplicate notice · point to canonical My-Portfolio
 
